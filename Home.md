@@ -2,5 +2,4 @@
 
 > Welcome to the guac-and-load-bugs wiki!
 
-## Pages
-- [Achievements](https://github.com/ssebs/guac-and-load-bugs/wiki/Achievements)
+If you have any issues with the game, please [create an issue](https://github.com/ssebs/guac-and-load-bugs/issues)!
